@@ -3,19 +3,6 @@
     7913503227,
     1221862634
   ],
-  "jobs": {
-    "1221862634:BYNKY80UcEs": {
-      "chat_id": 1221862634,
-      "duration": 0,
-      "message_id": 112,
-      "mode": "video",
-      "quality": "720",
-      "status": "error",
-      "title": "زمان های انگلیسی در یک نگاه : 12 زمان گرامر زبان انگلیسی",
-      "updated": 1795776344.2398427,
-      "url": "https://youtu.be/BYNKY80UcEs?is=R_OuJSq-q8-UVco6",
-      "video_id": "BYNKY80UcEs"
-    }
-  },
+  "jobs": {},
   "last_update_id": 227018101
 }
