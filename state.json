@@ -3,6 +3,19 @@
     7913503227,
     1221862634
   ],
-  "jobs": {},
-  "last_update_id": 227018101
+  "jobs": {
+    "7913503227:13UsJTmAmOs": {
+      "chat_id": 7913503227,
+      "duration": 0,
+      "message_id": 114,
+      "mode": "video",
+      "quality": "720",
+      "status": "error",
+      "title": "رانندگی شبانه با پژو ۲۰۷ tu5p پانوراما ارتقایافته | سمفونی سکوت و پاییز",
+      "updated": 1796140153.0923512,
+      "url": "https://www.youtube.com/watch?v=13UsJTmAmOs",
+      "video_id": "13UsJTmAmOs"
+    }
+  },
+  "last_update_id": 227018103
 }
