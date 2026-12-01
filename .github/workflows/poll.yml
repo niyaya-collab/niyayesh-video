@@ -9,6 +9,7 @@ on:
     - cron: "57 * * * *"
 
 permissions:
+  actions: write
   contents: write
 
 concurrency:
@@ -29,6 +30,7 @@ jobs:
       - name: Listen
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
           PYTHONUNBUFFERED: "1"
           WATCH_SECONDS: "9600"
         run: python bot.py --watch

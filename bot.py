@@ -297,6 +297,22 @@ def prepare_bot(token: str) -> None:
         print("could not refresh the command menu")
 
 
+def prepare_until_ready(token: str, deadline: float | None) -> None:
+    delay = 3.0
+    while True:
+        try:
+            prepare_bot(token)
+            return
+        except FatalTokenError:
+            raise
+        except TelegramError as exc:
+            print(f"telegram not ready status={exc.status}", flush=True)
+        if deadline is not None and time.time() >= deadline:
+            raise TelegramError("prepare", "telegram stayed unreachable", 0)
+        time.sleep(delay)
+        delay = min(delay * 2, 30.0)
+
+
 def clean_url(url: str) -> str:
     return url.rstrip(").,،؛»\"'")
 
@@ -1161,7 +1177,7 @@ def main() -> None:
         if deadline is not None:
             os.environ["WATCH_DEADLINE"] = str(deadline)
         print("watching", flush=True)
-        prepare_bot(token)
+        prepare_until_ready(token, deadline)
         release_abandoned_jobs()
         while deadline is None or time.time() < deadline:
             try:
